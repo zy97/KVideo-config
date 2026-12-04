@@ -200,6 +200,14 @@
     "priority": 5
   },
   {
+    "id": "slapibf",
+    "name": "🎬森林资源",
+    "baseUrl": "https://slapibf.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 5
+  },
+  {
     "id": "guangsu",
     "name": "🎬光速资源",
     "baseUrl": "https://api.guangsuapi.com/api.php/provide/vod",
@@ -219,14 +227,6 @@
     "id": "jyzyapi",
     "name": "🎬金鹰资源",
     "baseUrl": "https://jyzyapi.com/api.php/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 10
-  },
-  {
-    "id": "slapibf",
-    "name": "🎬森林资源",
-    "baseUrl": "https://slapibf.com/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
     "priority": 10
