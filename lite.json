@@ -238,5 +238,13 @@
     "group": "normal",
     "enabled": true,
     "priority": 10
+  },
+  {
+    "id": "guangsuapi",
+    "name": "🎬光速资源",
+    "baseUrl": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
+    "group": "normal",
+    "enabled": true,
+    "priority": 10
   }
 ]
