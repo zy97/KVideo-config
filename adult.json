@@ -168,14 +168,6 @@
     "priority": 1
   },
   {
-    "id": "xiaoji",
-    "name": "🔞小鸡资源",
-    "baseUrl": "https://api.xiaojizy.live/provide/vod",
-    "group": "premium",
-    "enabled": true,
-    "priority": 1
-  },
-  {
     "id": "danaizi",
     "name": "🔞-大奶子-",
     "baseUrl": "https://apidanaizi.com/api.php/provide/vod",
@@ -376,14 +368,6 @@
     "priority": 10
   },
   {
-    "id": "lziapi2",
-    "name": "🎬量子资源",
-    "baseUrl": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
-    "group": "normal",
-    "enabled": true,
-    "priority": 10
-  },
-  {
     "id": "slapibf",
     "name": "🎬森林资源",
     "baseUrl": "https://slapibf.com/api.php/provide/vod",
@@ -412,17 +396,41 @@
     "name": "🎬大地",
     "baseUrl": "https://dadiapi.com/api.php/provide/vod/at/json",
     "group": "normal",
-    "enabled": false,
-    "priority": 105,
-    "_comment": "超时/宕机"
+    "enabled": true,
+    "priority": 10
   },
   {
     "id": "ffzyapi2",
     "name": "🎬非凡资源",
     "baseUrl": "http://cj.ffzyapi.com/api.php/provide/vod",
     "group": "normal",
+    "enabled": true,
+    "priority": 10
+  },
+  {
+    "id": "ckzy",
+    "name": "🎬CK资源",
+    "baseUrl": "https://ckzy.me/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 10
+  },
+  {
+    "id": "xiaoji",
+    "name": "🔞小鸡资源",
+    "baseUrl": "https://api.xiaojizy.live/provide/vod",
+    "group": "premium",
     "enabled": false,
-    "priority": 105,
+    "priority": 101,
+    "_comment": "超时/宕机"
+  },
+  {
+    "id": "lziapi2",
+    "name": "🎬量子资源",
+    "baseUrl": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+    "group": "normal",
+    "enabled": false,
+    "priority": 101,
     "_comment": "超时/宕机"
   },
   {
@@ -431,16 +439,7 @@
     "baseUrl": "https://91md.me/api.php/provide/vod/from/mdm3u8",
     "group": "normal",
     "enabled": false,
-    "priority": 105,
-    "_comment": "超时/宕机"
-  },
-  {
-    "id": "ckzy",
-    "name": "🎬CK资源",
-    "baseUrl": "https://ckzy.me/api.php/provide/vod",
-    "group": "normal",
-    "enabled": false,
-    "priority": 105,
+    "priority": 106,
     "_comment": "超时/宕机"
   },
   {
@@ -449,7 +448,7 @@
     "baseUrl": "https://lbapi9.com/api.php/provide/vod/at/json",
     "group": "normal",
     "enabled": false,
-    "priority": 105,
+    "priority": 106,
     "_comment": "超时/宕机"
   },
   {
@@ -458,7 +457,7 @@
     "baseUrl": "https://www.xrbsp.com/api/json.php",
     "group": "normal",
     "enabled": false,
-    "priority": 105,
+    "priority": 106,
     "_comment": "超时/宕机"
   },
   {
@@ -467,7 +466,7 @@
     "baseUrl": "https://www.gdlsp.com/api/json.php",
     "group": "normal",
     "enabled": false,
-    "priority": 105,
+    "priority": 106,
     "_comment": "超时/宕机"
   },
   {
@@ -476,7 +475,7 @@
     "baseUrl": "https://api.maoyanapi.top/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 108,
+    "priority": 109,
     "_comment": "超时/宕机"
   },
   {
@@ -485,43 +484,7 @@
     "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
-    "priority": 125,
-    "_comment": "超时/宕机"
-  },
-  {
-    "id": "jinyingzy",
-    "name": "🎬金鹰资源",
-    "baseUrl": "http://jinyingzy.com/provide/vod",
-    "group": "normal",
-    "enabled": false,
-    "priority": 129,
-    "_comment": "超时/宕机"
-  },
-  {
-    "id": "1080zyku2",
-    "name": "🎬1080资源库",
-    "baseUrl": "https://api.1080zyku.com/inc/api_mac10.php",
-    "group": "normal",
-    "enabled": false,
-    "priority": 129,
-    "_comment": "超时/宕机"
-  },
-  {
-    "id": "lziapi3",
-    "name": "🎬量子资源",
-    "baseUrl": "http://cj.lziapi.com/api.php/provide/vod",
-    "group": "normal",
-    "enabled": false,
-    "priority": 129,
-    "_comment": "超时/宕机"
-  },
-  {
-    "id": "wujinapi2",
-    "name": "🎬无尽资源",
-    "baseUrl": "https://api.wujinapi.net/api.php/provide/vod",
-    "group": "normal",
-    "enabled": false,
-    "priority": 129,
+    "priority": 126,
     "_comment": "超时/宕机"
   },
   {
@@ -1125,7 +1088,7 @@
     "group": "normal",
     "enabled": false,
     "priority": 130,
-    "_comment": "超时/宕机"
+    "_comment": "接口解析错误"
   },
   {
     "id": "sdzyapi2",
@@ -1161,7 +1124,7 @@
     "group": "normal",
     "enabled": false,
     "priority": 130,
-    "_comment": "超时/宕机"
+    "_comment": "接口解析错误"
   },
   {
     "id": "kuaibozy",
@@ -1179,7 +1142,7 @@
     "group": "normal",
     "enabled": false,
     "priority": 130,
-    "_comment": "超时/宕机"
+    "_comment": "接口解析错误"
   },
   {
     "id": "prinevillesda",
@@ -1215,7 +1178,7 @@
     "group": "normal",
     "enabled": false,
     "priority": 130,
-    "_comment": "超时/宕机"
+    "_comment": "接口解析错误"
   },
   {
     "id": "anltv",
@@ -1350,7 +1313,7 @@
     "group": "normal",
     "enabled": false,
     "priority": 130,
-    "_comment": "超时/宕机"
+    "_comment": "接口解析错误"
   },
   {
     "id": "kkzy",
@@ -1812,6 +1775,15 @@
     "_comment": "超时/宕机"
   },
   {
+    "id": "jinyingzy",
+    "name": "🎬金鹰资源",
+    "baseUrl": "http://jinyingzy.com/provide/vod",
+    "group": "normal",
+    "enabled": false,
+    "priority": 130,
+    "_comment": "超时/宕机"
+  },
+  {
     "id": "ltzyapi",
     "name": "🎬蓝天资源",
     "baseUrl": "https://api.ltzyapi.com/api.php/provide/vod",
@@ -1842,6 +1814,15 @@
     "id": "cmpzy",
     "name": "🎬冠军资源",
     "baseUrl": "https://www.cmpzy.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": false,
+    "priority": 130,
+    "_comment": "超时/宕机"
+  },
+  {
+    "id": "1080zyku2",
+    "name": "🎬1080资源库",
+    "baseUrl": "https://api.1080zyku.com/inc/api_mac10.php",
     "group": "normal",
     "enabled": false,
     "priority": 130,
@@ -1884,6 +1865,15 @@
     "_comment": "超时/宕机"
   },
   {
+    "id": "lziapi3",
+    "name": "🎬量子资源",
+    "baseUrl": "http://cj.lziapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": false,
+    "priority": 130,
+    "_comment": "超时/宕机"
+  },
+  {
     "id": "fqzy",
     "name": "🎬番茄资源",
     "baseUrl": "http://api.fqzy.cc/api.php/provide/vod",
@@ -1914,6 +1904,15 @@
     "id": "77hanju",
     "name": "🎬77韩剧",
     "baseUrl": "https://www.77hanju.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": false,
+    "priority": 130,
+    "_comment": "超时/宕机"
+  },
+  {
+    "id": "wujinapi2",
+    "name": "🎬无尽资源",
+    "baseUrl": "https://api.wujinapi.net/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
     "priority": 130,
